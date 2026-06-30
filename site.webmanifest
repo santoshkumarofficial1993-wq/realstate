@@ -1,0 +1,12 @@
+{
+  "name": "Northpoint Properties",
+  "short_name": "Northpoint",
+  "description": "Residential real estate brokerage — buy, sell, and find your way home.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f4536",
+  "icons": [
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
